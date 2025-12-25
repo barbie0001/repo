@@ -1,1 +1,2 @@
 Initial content for repo2
+Second line of content
